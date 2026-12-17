@@ -1,3 +1,4 @@
+#!/usr/bin/env bash
 # Park_2021_PRJEB45207
 # https://www.ebi.ac.uk/ena/browser/view/PRJEB45207?show=reads
 
